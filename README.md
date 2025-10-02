@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+I'm currently learning Github Copilot.
+
 <!--
 **kkanth-ghub/kkanth-ghub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
